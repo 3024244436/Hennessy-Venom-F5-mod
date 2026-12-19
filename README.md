@@ -45,3 +45,7 @@ V9 使用七个前进挡，发动机最大扭矩参数为 1500。按原版仪表
 ## 卸载或回退
 
 退出游戏，移除上表列出的三个 F5 文件，或恢复备份。使用 Vortex 安装的用户请通过 Vortex 卸载。保留其他 Mod 共用的前置组件。
+
+## CET控制台命令
+<code> 
+Game.GetVehicleSystem():EnablePlayerVehicle("Vehicle.hennessey_f5", true, false)
