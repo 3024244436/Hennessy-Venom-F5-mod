@@ -2,7 +2,7 @@
 
 《赛博朋克 2077》PC 版独立车辆 Mod，版本 **V9（0.9.0）**。车辆采用白色车漆、黑色轮毂和红色发光轮圈，支持简体中文和英文。虚拟汽车经销商售价为 **€$1,000**，街头声望要求为 0。
 
-**[下载 V9 安装包](../../raw/main/Hennessey_F5_VCD_v9.zip)** · [下载 WolvenKit 工程](../../raw/main/F5_WolvenKit_v9.zip)
+**[下载 V9 安装包](https://github.com/3024244436/Hennessy-Venom-F5-mod/raw/refs/heads/main/Hennessey_F5_VCD_v9.zip)** · [下载 WolvenKit 工程](https://github.com/3024244436/Hennessy-Venom-F5-mod/raw/refs/heads/main/F5_WolvenKit_v9.zip)
 
 ## 安装到游戏
 
