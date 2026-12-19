@@ -1,8 +1,8 @@
 # Hennessey Venom F5 · Cyberpunk 2077
 
-《赛博朋克 2077》PC 版独立车辆 Mod，版本 **V9（0.9.0）**。车辆采用白色车漆、黑色轮毂和红色发光轮圈，支持简体中文和英文。虚拟汽车经销商售价为 **€$1,000**，街头声望要求为 0。
+《赛博朋克 2077》PC 版独立车辆 Mod，版本 **V10（0.10.0）**。车辆采用白色车漆、黑色轮毂和三段式红色发光轮圈，支持简体中文和英文。虚拟汽车经销商售价为 **€$1,000**，街头声望要求为 0。
 
-**[下载 V9 安装包](https://github.com/3024244436/Hennessy-Venom-F5-mod/raw/refs/heads/main/Hennessey_F5_VCD_v9.zip)** · [下载 WolvenKit 工程](https://github.com/3024244436/Hennessy-Venom-F5-mod/raw/refs/heads/main/F5_WolvenKit_v9.zip)
+**[下载 V10 安装包](https://github.com/3024244436/Hennessy-Venom-F5-mod/raw/refs/heads/main/Hennessey_F5_VCD_v10.zip)** · [下载 WolvenKit 工程](https://github.com/3024244436/Hennessy-Venom-F5-mod/raw/refs/heads/main/F5_WolvenKit_v10.zip)
 
 ## 安装到游戏
 
@@ -26,7 +26,13 @@
 - **经销商中没有 F5**。核对 YAML 路径，检查是否多套了一层目录。可在 TweakXL 日志中搜索 `hennessey_f5.yaml`。
 - **车名异常或车身不可见**。检查两个归档文件是否齐全，确认文件名没有多出 `.txt` 后缀，并排查旧版残留。
 
-V9 使用七个前进挡，发动机最大扭矩参数为 1500。按原版仪表曲线计算，七挡目标极速为 512 km/h（约 318 mph），尚未完成游戏内极速实测。
+V10 使用七个前进挡，发动机最大扭矩参数为 1500。按原版仪表曲线计算，七挡目标极速为 512 km/h（约 318 mph），尚未完成游戏内极速实测。
+
+### 轮圈与操控
+
+每个轮圈由三段等距的红色灯弧组成。灯弧采用圆角端部，自发光强度为 4.05 EV。柔和光晕取决于游戏泛光、曝光和环境光照。
+
+前轮横向和纵向摩擦倍率分别为 1.42 和 1.38，后轮为 1.48 和 1.42。后轮略高的横向抓地力用于减轻高速变线时的甩尾倾向。这组参数在所有车速下生效。
 
 ## 修改与重新部署
 

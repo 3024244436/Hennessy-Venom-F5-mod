@@ -73,6 +73,17 @@ Vehicle.hennessey_f5:
   vehDriveModelData:
     $base: Vehicle.v_sport1_rayfield_caliburn_inline0
     airResistanceFactor: 1.25
+    # Keep the Caliburn wheel geometry and suspension. Bias lateral grip slightly rearward.
+    wheelSetup:
+      $base: Vehicle.v_sport1_rayfield_caliburn_inline1
+      frontPreset:
+        $base: Vehicle.v_sport1_rayfield_caliburn_inline2
+        frictionMulLateral: 1.42
+        frictionMulLongitudinal: 1.38
+      backPreset:
+        $base: Vehicle.v_sport1_rayfield_caliburn_inline3
+        frictionMulLateral: 1.48
+        frictionMulLongitudinal: 1.42
   vehEngineData:
     $base: Vehicle.VehicleEngineData_4_SuperSport
     minRPM: 700
