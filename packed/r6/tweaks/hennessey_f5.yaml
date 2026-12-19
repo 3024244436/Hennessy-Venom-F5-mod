@@ -1,0 +1,103 @@
+UIIcon.hf5_icon:
+  $type: UIIcon_Record
+  atlasResourcePath: hennessey_f5\gui\hf5_icon.inkatlas
+  atlasPartName: hf5_icon
+
+# Keep the original reverse gear. Overlap adjacent forward gears for downshifts.
+hf5_gear_1:
+  $base: Vehicle.VehicleEngineData_4_SuperSport_inline1
+  torqueMultiplier: 0.95
+  minSpeed: 0
+  maxSpeed: 17
+  minEngineRPM: 700
+  maxEngineRPM: 8300
+
+hf5_gear_2:
+  $base: Vehicle.VehicleEngineData_4_SuperSport_inline2
+  torqueMultiplier: 0.65
+  minSpeed: 14
+  maxSpeed: 25
+  minEngineRPM: 3300
+  maxEngineRPM: 8300
+
+hf5_gear_3:
+  $base: Vehicle.VehicleEngineData_4_SuperSport_inline3
+  torqueMultiplier: 0.52
+  minSpeed: 22
+  maxSpeed: 33
+  minEngineRPM: 3400
+  maxEngineRPM: 8350
+
+hf5_gear_4:
+  $base: Vehicle.VehicleEngineData_4_SuperSport_inline4
+  torqueMultiplier: 0.44
+  minSpeed: 30
+  maxSpeed: 41.5
+  minEngineRPM: 3700
+  maxEngineRPM: 8400
+
+hf5_gear_5:
+  $base: Vehicle.VehicleEngineData_4_SuperSport_inline5
+  torqueMultiplier: 0.405
+  minSpeed: 38
+  maxSpeed: 50.5
+  minEngineRPM: 3900
+  maxEngineRPM: 8500
+
+hf5_gear_6:
+  $base: Vehicle.VehicleEngineData_4_SuperSport_inline6
+  torqueMultiplier: 0.37
+  minSpeed: 47
+  maxSpeed: 60
+  minEngineRPM: 4100
+  maxEngineRPM: 8600
+
+hf5_gear_7:
+  $base: Vehicle.VehicleEngineData_4_SuperSport_inline7
+  torqueMultiplier: 0.34
+  minSpeed: 56
+  # Stock vehicle_ui.speed_to_multiplier at high speed is 4.6 (mph).
+  # 512 km/h / 1.609344 / 4.6
+  maxSpeed: 69.161315
+  minEngineRPM: 4100
+  maxEngineRPM: 9000
+
+Vehicle.hennessey_f5:
+  $base: Vehicle.v_sport1_rayfield_caliburn_player
+  displayName: LocKey#hf5_name
+  entityTemplatePath: hennessey_f5\vehicles\hf5_body.ent
+  appearanceName: rayfield_caliburn__basic_player_01
+  destroyedAppearance: rayfield_caliburn__basic_burnt_01
+  player_audio_resource: v_car_porsche_911_turbo
+  icon: UIIcon.hf5_icon
+  vehDriveModelData:
+    $base: Vehicle.v_sport1_rayfield_caliburn_inline0
+    airResistanceFactor: 1.25
+  vehEngineData:
+    $base: Vehicle.VehicleEngineData_4_SuperSport
+    minRPM: 700
+    maxRPM: 9000
+    engineMaxTorque: 1500
+    gears:
+      - !remove Vehicle.VehicleEngineData_4_SuperSport_inline1
+      - !remove Vehicle.VehicleEngineData_4_SuperSport_inline2
+      - !remove Vehicle.VehicleEngineData_4_SuperSport_inline3
+      - !remove Vehicle.VehicleEngineData_4_SuperSport_inline4
+      - !remove Vehicle.VehicleEngineData_4_SuperSport_inline5
+      - !remove Vehicle.VehicleEngineData_4_SuperSport_inline6
+      - !remove Vehicle.VehicleEngineData_4_SuperSport_inline7
+      - !append hf5_gear_1
+      - !append hf5_gear_2
+      - !append hf5_gear_3
+      - !append hf5_gear_4
+      - !append hf5_gear_5
+      - !append hf5_gear_6
+      - !append hf5_gear_7
+
+Vehicle.hennessey_f5.dealerAtlasPath: "hennessey_f5/gui/hf5_icon.inkatlas"
+Vehicle.hennessey_f5.dealerPartName: "hf5_dealer"
+Vehicle.hennessey_f5.dealerPrice: 1000
+Vehicle.hennessey_f5.dealerCred: 0
+
+Vehicle.vehicle_list.list:
+  - !append t"Vehicle.hennessey_f5"

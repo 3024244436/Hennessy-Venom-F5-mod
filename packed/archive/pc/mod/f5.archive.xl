@@ -1,0 +1,6 @@
+localization:
+  onscreens:
+    en-us:
+      - hennessey_f5\localization\en-us.json
+    zh-cn:
+      - hennessey_f5\localization\zh-cn.json
