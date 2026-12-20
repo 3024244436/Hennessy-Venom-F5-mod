@@ -56,3 +56,5 @@ V10 使用七个前进挡，发动机最大扭矩参数为 1500。按原版仪�
 ```lua
 Game.GetVehicleSystem():EnablePlayerVehicle("Vehicle.hennessey_f5", true, false)
 ```
+## 实机演示视频连接
+- (https://www.bilibili.com/video/BV1wUUjzsEhd/?vd_source=745bdcf1b2ec7725e0c6f88e8801cf88)
